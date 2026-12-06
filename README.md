@@ -1,6 +1,6 @@
 # 歯のケア図鑑 — 虫歯対策・どこを磨く？・C1〜C4の意味・歯ブラシ選び完全ガイド
 
-**公開URL（GitHub Pages）**: https://pg-darksan.github.io/dental-care-atlas/
+**公開URL（GitHub Pages）**: https://dental-care-atlas.hisator-notebook.com/
 
 ## 主なコンテンツ・機能
 
